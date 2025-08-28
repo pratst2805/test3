@@ -1,0 +1,20 @@
+/* ImageScrollBar.css */
+
+.image-scroll-container {
+    overflow-x: auto;
+    white-space: nowrap;
+    width: 100%;
+    scrollbar-width: none; /* Firefox */
+  }
+  
+  .image-scroll-bar {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .scroll-image {
+    height: 100px;
+    margin-right: 10px;
+    object-fit: cover;
+  }
+  
